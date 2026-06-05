@@ -1,0 +1,7 @@
+<h1>All Posts</h1>
+<% @posts.each do |post| %>
+  <div style="border: 1px solid #ccc; padding: 10px; margin-bottom: 10px;">
+    <h3><%= post.title %></h3>
+    <p><%= post.body %></p>
+  </div>
+<% end %>
